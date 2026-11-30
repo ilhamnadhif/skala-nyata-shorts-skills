@@ -1,0 +1,25 @@
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+*secret*.json
+*credentials*.json
+upload_receipt.json
+
+# Runtime outputs & heavy media
+node_modules/
+build/
+output/
+prototypes/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+*.mp3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

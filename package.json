@@ -1,0 +1,10 @@
+{
+  "name": "skala-nyata-shorts-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end automated YouTube Shorts real-footage documentary production & browser uploader skills",
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
