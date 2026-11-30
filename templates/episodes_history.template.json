@@ -1,0 +1,182 @@
+{
+  "rotationPillars": [
+    "extreme_machines",
+    "secret_facilities",
+    "extreme_experiments",
+    "extreme_nature_physics",
+    "history_archive",
+    "space_astronomy"
+  ],
+  "wahGate": {
+    "rule": "STRICT 2-OF-4 WAH FILTER: Every candidate episode MUST satisfy at least 2 of 4 jaw-dropping criteria for adult Indonesian viewers (25-44): (1) Secret/Hidden/Forbidden Facility, (2) Mind-Bending Paradox that triggers skepticism, (3) Real Lethal Stakes/Extreme Survival, (4) Colossal Trillion-Rupiah Scale/Geopolitical Debate.",
+    "bannedTopicTypes": [
+      "Small everyday factory/repair tutorials without colossal stakes (e.g. rail welding)",
+      "Cute or recycled small-animal trivia (e.g. mantis shrimp, common ocean trivia)",
+      "Dry school-textbook facts that only provoke passive awe without a sharp 2-camp debate dilemma"
+    ],
+    "tierSBacklog": [
+      {
+        "entity": "ITER Artificial Sun Fusion Reactor",
+        "pillar": "extreme_machines",
+        "angle": "Matahari buatan 150 juta °C (10x inti Matahari) senilai Rp 400 Triliun di Prancis — menjawab langsung pertanyaan komentar Ep 4: benda apa yang mampu menahan panasnya?",
+        "legalSources": [
+          "ITER Open Media / Wikimedia Commons",
+          "CERN / ESA",
+          "Pexels 4K"
+        ],
+        "debateDilemma": "Rp 400 Triliun untuk energi tak terbatas masa depan — investasi jenius penyelamat Bumi atau proyek paling boros dalam sejarah?"
+      },
+      {
+        "entity": "USS Gerald R. Ford Nuclear Aircraft Carrier",
+        "pillar": "extreme_machines",
+        "angle": "Kota terapung Rp 210 Triliun dengan 2 reaktor nuklir yang sanggup berlayar 25 tahun tanpa isi BBM & melontarkan jet tempur dari 0 ke 260 km/jam dalam 2 detik!",
+        "legalSources": [
+          "DVIDS U.S. DoD Public Domain 4K",
+          "Wikimedia Commons"
+        ],
+        "debateDilemma": "Rp 210 Triliun cuma untuk 1 kapal perang nuklir — simbol keunggulan teknologi mutlak atau pemborosan anggaran militer gila?"
+      },
+      {
+        "entity": "Sandia Mach 8 Rocket Sled F-4 Phantom Crash Test",
+        "pillar": "extreme_experiments",
+        "angle": "Kenapa ilmuwan menabrakkan jet tempur F-4 asli berkecepatan hampir 800 km/jam ke tembok beton 3,6 meter hingga hancur jadi debu dalam 0,03 detik? (Uji dinding reaktor nuklir!)",
+        "legalSources": [
+          "Sandia National Laboratories Public Domain",
+          "Internet Archive / Wikimedia Commons",
+          "DVIDS"
+        ],
+        "debateDilemma": "Dengan dinding beton sekuat ini, menurutmu Indonesia sudah siap bangun PLTN sendiri — atau tetap terlalu berisiko di Cincin Api?"
+      },
+      {
+        "entity": "Cheyenne Mountain Nuclear Bunker Complex",
+        "pillar": "secret_facilities",
+        "angle": "600 meter di dalam gunung granit padat, manusia membangun kota anti-kiamat di balik pintu baja 25 ton — dan seluruh gedungnya berdiri di atas 1.300 pegas raksasa!",
+        "legalSources": [
+          "DVIDS U.S. DoD Public Domain 4K",
+          "Wikimedia Commons",
+          "Internet Archive"
+        ],
+        "debateDilemma": "Kalau perang nuklir beneran pecah, kamu lebih pilih bertahan hidup bertahun-tahun di dalam bunker bawah tanah atau tidak?"
+      },
+      {
+        "entity": "Nuclear Submarine 6 Months Underwater",
+        "pillar": "extreme_machines",
+        "angle": "Kapal selam nuklir ini bisa bersembunyi di dasar samudra 6 bulan tanpa pernah muncul — bikin oksigen & air minum sendiri dari air laut sambil membawa kekuatan menghancurkan 1 benua!",
+        "legalSources": [
+          "DVIDS U.S. DoD Public Domain 4K",
+          "NOAA Public Domain"
+        ],
+        "debateDilemma": "Digaji ratusan juta tapi dikurung di tabung baja tanpa matahari berbulan-bulan — kamu sanggup ambil pekerjaan ini atau ogah?"
+      },
+      {
+        "entity": "Chernobyl New Safe Confinement Steel Arch",
+        "pillar": "secret_facilities",
+        "angle": "Bangunan bergerak terbesar di Bumi (36.000 ton, lebih besar dari stadion bola, Rp 35 Triliun) yang digeser perlahan untuk mengurung radiasi Chernobyl selama 100 tahun!",
+        "legalSources": [
+          "Wikimedia Commons CC-BY",
+          "EBRD / Archive",
+          "NASA"
+        ],
+        "debateDilemma": "Rp 35 Triliun cuma untuk mengurung satu kesalahan tahun 1986 — bukti manusia tidak boleh main-main dengan nuklir atau bukti teknik modern makin aman?"
+      },
+      {
+        "entity": "Nuclear Reactor Cherenkov Blue Radiation Pool",
+        "pillar": "secret_facilities",
+        "angle": "Kenapa kolam air reaktor nuklir menyala biru terang seperti sihir — dan apa jadinya secara fisika nyata kalau manusia nekat berenang di dalamnya?",
+        "legalSources": [
+          "Wikimedia Commons Public Domain",
+          "NRC / DOE Public Domain",
+          "YouTube CC-BY University Reactors"
+        ],
+        "debateDilemma": "Secara fisika air meredam radiasi dengan sangat ekstrem — tapi jujur, kalau dibayar Rp 1 Miliar berani nggak celupkan kaki di permukaan kolam ini?"
+      },
+      {
+        "entity": "CERN Antimatter Cost & ALPHA Factory",
+        "pillar": "extreme_experiments",
+        "angle": "Zat paling mahal di alam semesta (Rp 1.000 Kuadriliun per gram!) — menjawab langsung pertanyaan terbanyak penonton Ep 4: gimana ilmuwan menangkap & menyimpan zat yang meledak jika menyentuh wadahnya?",
+        "legalSources": [
+          "CERN Videos Open API 4K (ALPHA Antimatter Factory)"
+        ],
+        "debateDilemma": "Jika suatu hari manusia bisa bikin 1 gram antimateri untuk bahan bakar pesawat antarbintang, menurutmu lebih banyak manfaatnya atau justru jadi senjata kiamat?"
+      },
+      {
+        "entity": "Mariana Trench 11 KM Extreme Pressure & Plastic",
+        "pillar": "extreme_nature_physics",
+        "angle": "11 km di dasar Palung Mariana (Gunung Everest pun tenggelam total!) tekanannya setara 1.600 gajah menindih 1 mobil — tapi di titik paling terisolasi Bumi, manusia malah menemukan kantong plastik!",
+        "legalSources": [
+          "NOAA Ocean Exploration Public Domain",
+          "Wikimedia Commons",
+          "Vox V4 Scale Collage (Everest vs Mariana)"
+        ],
+        "debateDilemma": "Sampah plastik kita sudah lebih dulu sampai ke titik terdalam Bumi sebelum manusia sendiri — menurutmu ini masih bisa diperbaiki atau sudah terlambat?"
+      },
+      {
+        "entity": "U.S. Navy Full Ship Shock Trials (Underwater 18-Ton Blast)",
+        "pillar": "extreme_experiments",
+        "angle": "Kenapa Angkatan Laut sengaja meledakkan 18 ton bahan peledak tepat di samping kapal induk Rp 210 Triliun miliknya sendiri hingga memicu gempa 3,9 skala Richter?!",
+        "legalSources": [
+          "DVIDS U.S. DoD Public Domain 4K"
+        ],
+        "debateDilemma": "Berani nggak jadi kru yang wajib tetap berada di dalam kapal saat bom 18 ton diledakkan di samping lambung?"
+      },
+      {
+        "entity": "Svalbard Global Seed Vault Arctic Doomsday Bunker",
+        "pillar": "secret_facilities",
+        "angle": "Di pulau es Kutub Utara yang lebih banyak beruang kutub daripada manusia, hampir semua negara (termasuk Indonesia!) diam-diam menitipkan 1,3 juta benih di dalam gunung es anti-kiamat!",
+        "legalSources": [
+          "Wikimedia Commons CC-BY",
+          "NOAA / Arctic Public Domain",
+          "Pexels 4K"
+        ],
+        "debateDilemma": "Kalau bencana global bikin pasokan pangan runtuh, menurutmu brankas benih ini cukup menyelamatkan peradaban atau manusia tetap butuh rencana cadangan di planet lain?"
+      },
+      {
+        "entity": "NASA Aerogel 99.8% Air Heatproof Material",
+        "pillar": "extreme_nature_physics",
+        "angle": "Material padat paling ringan di Bumi: 99,8% isinya cuma udara sampai seperti asap beku, tapi kuat menahan semburan api las 1.300°C tepat di bawah bunga segar!",
+        "legalSources": [
+          "NASA Images & Video Library Public Domain",
+          "Wikimedia Commons"
+        ],
+        "debateDilemma": "Kalau material insulasi gila ini suatu hari dijual murah untuk tembok rumah di Indonesia biar adem tanpa AC, kamu bakal langsung pasang atau ragu soal ketahanannya?"
+      }
+    ]
+  },
+  "slotStrategy": {
+    "video1": {
+      "scheduleWIB": "11:00",
+      "targetDurationSec": "55-68",
+      "actsAndWords": "4 complete escalating acts (~120-145 words) at calm authoritative 125-135 WPM Indonesian — complete thorough storytelling, NEVER rushed, MUST pass 2-of-4 WAH filter & end with a sharp 2-camp opinion dilemma + pinned comment",
+      "pacingStyle": "Full ~1-Minute Documentary — iconic 4K Frame-0 shock, 20-25 distinct shots (~2.3-2.8s/shot), 100% royalty-free audio, optional infographic or Vox/Johnny Harris mixed-media scale collage only when story needs it",
+      "audienceMood": "Adult Indonesian viewers (25-44) — jaw-dropping mega-machines, secret facilities, lethal tests, mind-bending physics & Trillion-Rupiah stakes (ZERO boring school trivia!)",
+      "preferredPillars": [
+        "extreme_machines",
+        "secret_facilities",
+        "extreme_experiments",
+        "extreme_nature_physics"
+      ]
+    },
+    "video2": {
+      "scheduleWIB": "18:30",
+      "targetDurationSec": "62-76",
+      "actsAndWords": "4-5 deep escalating acts (~135-165 words) at calm authoritative 125-135 WPM Indonesian — proven CERN (127K+ views, 79.1% Stayed) & Ep 8 (90% AVD) blueprint, MUST pass 2-of-4 WAH filter & end with a sharp 2-camp opinion dilemma + pinned comment",
+      "pacingStyle": "Deep Cinematic Mini-Documentary — iconic 4K/5K Frame-0 shock, 23-29 distinct shots (~2.3-2.8s/shot), 100% royalty-free audio, optional infographic or Vox/Johnny Harris mixed-media scale collage only when story needs it",
+      "audienceMood": "Prime-time evening — immersive secret/paradox storytelling, colossal machines, secret facilities, survival/history archives, extreme nature & Trillion-Rupiah stakes (ZERO boring school trivia!)",
+      "preferredPillars": [
+        "secret_facilities",
+        "extreme_machines",
+        "extreme_experiments",
+        "history_archive",
+        "extreme_nature_physics",
+        "space_astronomy"
+      ]
+    }
+  },
+  "cooldownRules": {
+    "sameEntityDays": 90,
+    "avoidLastNPillars": 3,
+    "maxSpaceRatio": "1 in 6 episodes (keep channel mass-market, never overly space-heavy)",
+    "hardDurationRule": "Never rush Indonesian narration past 135 WPM. BOTH video1 (55-68s, 4 acts) and video2 (62-76s, 4-5 acts) MUST give complete, unhurried documentary explanations with 100% royalty-free audio and a mandatory 2-camp opinion dilemma ending."
+  },
+  "episodes": []
+}
