@@ -1,0 +1,50 @@
+name: Mirror release asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: Direct source URL
+        required: true
+        type: string
+      release_tag:
+        description: Release tag
+        required: true
+        type: string
+      asset_name:
+        description: Asset filename
+        required: true
+        type: string
+      content_type:
+        description: MIME type
+        required: false
+        default: application/octet-stream
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Download source asset to runner scratch
+        env:
+          SOURCE_URL: ${{ inputs.source_url }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mirror-asset
+          curl -L --fail --retry 8 --retry-all-errors --retry-delay 4             -A 'Mozilla/5.0 SkalaNyataMirror/1.0'             "$SOURCE_URL" -o "/tmp/mirror-asset/$ASSET_NAME"
+          ls -lh "/tmp/mirror-asset/$ASSET_NAME"
+          sha256sum "/tmp/mirror-asset/$ASSET_NAME"
+
+      - name: Upload asset to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          gh release upload "$RELEASE_TAG" "/tmp/mirror-asset/$ASSET_NAME"             --repo ilhamnadhif/skala-nyata-shorts-skills             --clobber
